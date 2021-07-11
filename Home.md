@@ -2,6 +2,8 @@ Vimwintab Wiki
 ==============
 Welcome to the [vimwintab](https://github.com/boson-joe/vimwintab) Vim plugin wiki!
 
+Type `:h vimwintab` command in Vim to see documentation in there.
+
 Table of contents
 -----------------
 
