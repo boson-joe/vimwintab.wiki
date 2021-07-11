@@ -1,7 +1,7 @@
 Vimwintab autocommands
 ======================
 
-[Go to main](https://github.com/boson-joe/vimwintab/wiki#vimwintab-wiki)<br>
+[Go to main page](https://github.com/boson-joe/vimwintab/wiki#vimwintab-wiki)<br>
 [Go to development](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-development#vimwintab-development)
 
 Please note that this page is for people interested in developing the [plugin](https://github.com/boson-joe/vimwintab). Go to the [User Guide](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-User-Guide#vimwintab-user-guide) to find information on how to use it, or [Customization Guide](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-customization-guide#vimwintab-customization-guide) on changing the plugin's behavior.
