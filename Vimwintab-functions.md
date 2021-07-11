@@ -247,3 +247,6 @@ Debug
 **EchoAllWinInfo(winid)**<br>
 **DebugInfo()**<br>
 Debug functions that print info about different structs.
+
+-----
+[Go up](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-functions#vimwintab-functions)
