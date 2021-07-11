@@ -3,7 +3,7 @@ Vimwintab User Guide
 
 This is a user guide to the [**Vimwintab**](https://github.com/boson-joe/vimwintab) Vim plugin.
 
-[Go back to main page](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-Wiki-Home-Page#vimwintab-wiki)
+[Go to main page](https://github.com/boson-joe/vimwintab/wiki#vimwintab-wiki)
 
 Table of contents
 -----------------
