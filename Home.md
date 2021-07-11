@@ -25,12 +25,12 @@ To find out how to customize your experience go to [Customization Guide](https:/
 Installation
 ------------
 
-Guidelines for plugin's installation could be found on [this page](https://github.com/boson-joe/vimwintab/wiki/_new#vimwintab-installation-guide).
+Guidelines for plugin's installation could be found on [this page](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-installation-guide#vimwintab-installation-guide).
 
 License
 -------
 
-The license this software is distributed on could be found [here]().
+The license this software is distributed on could be found [here](https://github.com/boson-joe/vimwintab/blob/master/license.txt).
 
 Development
 -----------
