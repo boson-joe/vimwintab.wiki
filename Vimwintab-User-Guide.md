@@ -1,9 +1,9 @@
 Vimwintab User Guide
 ====================
 
-This is a user guide to the [**Vimwintab**](https://github.com/boson-joe/vimwintab) Vim plugin.
-
 [Go to main page](https://github.com/boson-joe/vimwintab/wiki#vimwintab-wiki)
+
+This is a user guide to the [**Vimwintab**](https://github.com/boson-joe/vimwintab) Vim plugin.
 
 Table of contents
 -----------------
