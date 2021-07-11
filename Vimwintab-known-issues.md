@@ -1,7 +1,7 @@
 Vimwintab known issues
 ======================
 
-[Go to main](https://github.com/boson-joe/vimwintab/wiki#vimwintab-wiki)<br>
+[Go to main page](https://github.com/boson-joe/vimwintab/wiki#vimwintab-wiki)<br>
 [Go to development](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-development#vimwintab-development)
 
 This page describes knows issues currently present in the [plugin](https://github.com/boson-joe/vimwintab).
