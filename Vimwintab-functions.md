@@ -8,6 +8,15 @@ This is a list of functions provided by the plugin, grouped by its functionality
 
 Please note that this page is here to describe technical details of the plugin - you are not supposed to call these from outside of the script file itself. Please refer to [User Guide](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-User-Guide#vimwintab-user-guide) to see how you can interact with the plugin as a user, and [Customization Guide](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-customization-guide#vimwintab-customization-guide) to see how to change the plugin's behavior.
 
+Table of Contents
+-----------------
+
+* [Initializers for datastructures](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-functions#initializers-for-datastructures)
+* [Helpers](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-functions#helpers)
+* [Windows](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-functions#windows)
+* [Buffers](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-functions#buffers)
+* [Tabs](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-functions#tabs)
+* [Debug](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-functions#debug)
 
 Initializers for datastructures
 -------------------------------
