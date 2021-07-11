@@ -9,7 +9,7 @@ This is a guide on installation of [vimwintab](https://github.com/boson-joe/vimw
 Table of Contents
 -----------------
 
-* [Manual](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-installation-guide)
+* [Manual](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-installation-guide#manual)
 * [Plugin manager](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-installation-guide)
 
 Manual
