@@ -1,4 +1,20 @@
 Vimwintab installation guide
 ============================
 
+
+[Go to main page](https://github.com/boson-joe/vimwintab/wiki#vimwintab-wiki)
+
 This is a guide on installation of [vimwintab](https://github.com/boson-joe/vimwintab) Vim plugin.
+
+Table of Contents
+-----------------
+
+* [Manual]()
+* [Plugin manager]()
+
+Manual
+------
+
+
+Plugin manager
+--------------
