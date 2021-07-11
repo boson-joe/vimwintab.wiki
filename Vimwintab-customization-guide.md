@@ -3,7 +3,7 @@ Vimwintab customization guide
 
 This is a customization guide to the [**Vimwintab**](https://github.com/boson-joe/vimwintab) Vim plugin.
 
-[Go to main page] [Go to User Guide](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-User-Guide#vimwintab-user-guide)
+[Go to main page](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-Wiki-Home-Page#vimwintab-wiki) [Go to User Guide](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-User-Guide#vimwintab-user-guide)
 
 Table of contents
 -----------------
