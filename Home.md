@@ -7,31 +7,35 @@ Table of contents
 
 * [Usage](https://github.com/boson-joe/vimwintab/wiki#usage)
 * [Customization](https://github.com/boson-joe/vimwintab/wiki#customization)
-* [Development](https://github.com/boson-joe/vimwintab/wiki#development)
 * [Installation](https://github.com/boson-joe/vimwintab/wiki#installation)
 * [License](https://github.com/boson-joe/vimwintab/wiki#license)
+* [Development](https://github.com/boson-joe/vimwintab/wiki#development)
 * [Contacts](https://github.com/boson-joe/vimwintab/wiki#contacts)
 
 Usage
 -----
 
-For plugin usage find the [User Guide](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-User-Guide#vimwintab-user-guide)<br>
+[User Guide](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-User-Guide#vimwintab-user-guide) is here to help you start using the plugin.<br>
 
 Customization
 -------------
 
-To find out how to customize your experience go to [Customization Guide](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-customization-guide#vimwintab-customization-guide)<br>
+To find out how to customize your experience go to [Customization Guide](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-customization-guide#vimwintab-customization-guide).<br>
+
+Installation
+------------
+
+Guidelines for plugin's installation could be found on [this page](https://github.com/boson-joe/vimwintab/wiki/_new#vimwintab-installation-guide).
+
+License
+-------
+
+The license this software is distributed on could be found [here]().
 
 Development
 -----------
 
 If you would like to participate in plugin's development please visit [Development](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-development#vimwintab-development) to find out how you could do it.
-
-Installation
-------------
-
-License
--------
 
 Contacts
 --------
