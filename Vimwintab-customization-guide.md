@@ -8,21 +8,21 @@ This is a customization guide to the [**Vimwintab**](https://github.com/boson-jo
 Table of contents
 -----------------
 
-* [Description](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-customization-guide/_edit#description)
-* Variables
-* Change behaviour during execution
+* [Description](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-customization-guide#description)
+* [Variables](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-customization-guide#variables)
+* [Change behavior during execution](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-customization-guide#change-behaviour-during-execution)
 
 Description
 -----------
 
-The behaviour of the plugin can be changed to your liking. There are to ways of doing it:
-1) you can define global variables mentioned below in your vimrc file - that's how you can change the plugin's behaviour permanently;
-2) you can also use `:VWTChangeMode` command during plugin's execution to change its behaviour on the fly. It takes a dictionary as an argument, see below what items you can use.
+The behavior of the plugin can be changed to your liking. There are to ways of doing it:
+1) you can define global variables mentioned below in your vimrc file - that's how you can change the plugin's behavior permanently;
+2) you can also use `:VWTChangeMode` command during plugin's execution to change its behavior on the fly. It takes a dictionary as an argument, see below what items you can use.
 
 Variables
 ---------
 
-Here is a list of variables and their possible values that you can place in your vimrc file to change the plugin's behaviour:
+Here is a list of variables and their possible values that you can place in your vimrc file to change the plugin's behavior:
 
 `g:wintab_mode`<br>
 Defines a mode in which plugin operates. The following modes are supported:
@@ -60,7 +60,7 @@ Defines time in milliseconds when data structures will be updated and tabs redra
 Change behaviour during execution
 ---------------------------------
 
-To change the plugin's behaviour during execution, you could call `:VWTChangeMode` command and give it a single argument, which is a dict with the following possible keys and values:<br>
+To change the plugin's behavior during execution, you could call `:VWTChangeMode` command and give it a single argument, which is a dict with the following possible keys and values:<br>
 &emsp;    "mode"<br>mode of the plugin<br>
 &emsp;    "new_tab"<br>if should go to a newly opened tab<br>
 &emsp;    "left_b"<br>how left tab border should look like<br>
@@ -75,3 +75,6 @@ To change the plugin's behaviour during execution, you could call `:VWTChangeMod
 You can also provide it with an empty dict. 
 
 If some items are absent then the corresponding variables will be set to defaults or your defines, which are at place when plugin started up.
+
+------
+[Go up](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-customization-guide#vimwintab-customization-guide)
