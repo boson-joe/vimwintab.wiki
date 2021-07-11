@@ -8,24 +8,24 @@ This is a user guide to the [**Vimwintab**](https://github.com/boson-joe/vimwint
 Table of contents
 -----------------
 
-* [Basic description](https://github.com/boson-joe/vimwintab/wiki/_new#basic-description);
-* [Modes](https://github.com/boson-joe/vimwintab/wiki/_new#modes);
-* [Adding/deleting windows/buffers](https://github.com/boson-joe/vimwintab/wiki/_new#addingdeleting-windowsbuffers);
-* [Navigating a tab bar](https://github.com/boson-joe/vimwintab/wiki/_new#navigating-a-tab-bar);
-* [Turning the plugin on/off, dealing with issues](https://github.com/boson-joe/vimwintab/wiki/_new#turning-the-plugin-onoff-dealing-with-issues);
-* [Customization](https://github.com/boson-joe/vimwintab/wiki/_new#customization).
+* [Basic description](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-User-Guide#basic-description);
+* [Modes](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-User-Guide#modes);
+* [Adding/deleting windows/buffers](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-User-Guide#addingdeleting-windowsbuffers);
+* [Navigating a tab bar](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-User-Guide#navigating-a-tab-bar);
+* [Turning the plugin on/off, dealing with issues](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-User-Guide#turning-the-plugin-onoff-dealing-with-issues);
+* [Customization](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-User-Guide#customization).
 
 
 Basic description
 -----------------
 
-This is simple - you have windows that display files. These files are added to a tab bar. Each window has a tab bar that shows the files opened in that window. You can [navigate](https://github.com/boson-joe/vimwintab/wiki/_new#navigating-a-tab-bar) through the tabs on each tab bar without thinking much about the buffers. Each tab bar has a current tab, that is shown in the window.
+This is simple - you have windows that display files. These files are added to a tab bar. Each window has a tab bar that shows the files opened in that window. You can [navigate](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-User-Guide#navigating-a-tab-bar) through the tabs on each tab bar without thinking much about the buffers. Each tab bar has a current tab, that is shown in the window.
 
-Yes, technically all the buffers are still in place, of course, but you don't need to use the buffer list to [navigate](https://github.com/boson-joe/vimwintab/wiki/_new#navigating-a-tab-bar). You can say that you don't need to know buffers' numbers to jump between them conveniently, but that depends on how you use the plugin, more about that in [Adding window and buffers](https://github.com/boson-joe/vimwintab/wiki/_new#addingdeleting-windowsbuffers) section of this guide.
+Yes, technically all the buffers are still in place, of course, but you don't need to use the buffer list to [navigate](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-User-Guide#navigating-a-tab-bar). You can say that you don't need to know buffers' numbers to jump between them conveniently, but that depends on how you use the plugin, more about that in [Adding window and buffers](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-User-Guide#addingdeleting-windowsbuffers) section of this guide.
 
 The plugin provides a set of commands that you may find below. You may find it useful to remap them for convenience, see how by typing `:h :map` in Vim command line.
 
-Some parts of the plugin can be [customized](https://github.com/boson-joe/vimwintab/wiki/_new#customization) to make your usage of it more pleasant. You can either set variables in you vimrc, or change them during execution of the plugin.
+Some parts of the plugin can be [customized](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-User-Guide#customization) to make your usage of it more pleasant. You can either set variables in you vimrc, or change them during execution of the plugin.
 
 Modes
 -----
@@ -39,7 +39,7 @@ If in `fullauto` mode, the plugin will add a new buffer to a window each time th
 
 `halfman` mode is almost the same as fullauto one, but a buffer is added to a tab bar only when this buffer is created. The is, when there is a new buffer, it is added to a current window. You can still add this buffer to other windows manually. 
 
-`fullman` mode is here if you don't want the plugin to interfere much into your workflow - buffers are not added to tab bars automatically at all, neither upon entrance, nor on creation - you need to [add](https://github.com/boson-joe/vimwintab/wiki/_new#addingdeleting-windowsbuffers) them manually. Besides that, the plugin will not account any opened windows - you will need to [tell](https://github.com/boson-joe/vimwintab/wiki/_new#addingdeleting-windowsbuffers) the plugin to notice the window before to add a buffer to its tab bar.
+`fullman` mode is here if you don't want the plugin to interfere much into your workflow - buffers are not added to tab bars automatically at all, neither upon entrance, nor on creation - you need to [add](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-User-Guide#addingdeleting-windowsbuffers) them manually. Besides that, the plugin will not account any opened windows - you will need to [tell](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-User-Guide#addingdeleting-windowsbuffers) the plugin to notice the window before to add a buffer to its tab bar.
 
 To change the mode, define `g:wintab_mode` variable in your vimrc file and initialize it to one of the buffers' names above.
 
@@ -90,7 +90,7 @@ These two functions will slide the tab bar to the left or right accordingly. Use
 These set of function allows to hide/show a current tab bar, all the bars at currently displayed windows, or toggle them.
 
 `:VWTChangeMode'<br>
-This one will set customizable parameters to the values provided in an argument dictionary. If the dict is empty then it will set the values to the default ones, taken into account parameters set by you in your vimrc. The command also re-reads windows and buffers. The possible items you can provide in a dict are the following (for values of this items see [Customization](https://github.com/boson-joe/vimwintab/wiki/_new#customization)):<br>
+This one will set customizable parameters to the values provided in an argument dictionary. If the dict is empty then it will set the values to the default ones, taken into account parameters set by you in your vimrc. The command also re-reads windows and buffers. The possible items you can provide in a dict are the following (for values of this items see [Customization](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-User-Guide#customization)):<br>
 &emsp;    "mode"<br>
 &emsp;    "new_tab"<br>
 &emsp;    "left_b"<br>
@@ -119,9 +119,9 @@ Redraws visible tabs. Useful if the plugin didn't catch a change in layout.
 Customization
 -------------
 
-How plugin is operates can be determined either by setting plugin parameters in your vimrc file, or using `VWTChangeMode` command. See [Customization] page for more info on customization.
+How plugin is operates can be determined either by setting plugin parameters in your vimrc file, or using `VWTChangeMode` command. See [Customization Guide](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-customization-guide#vimwintab-customization-guide) page for more info on customization.
 
 
 
 -------------
-[Go up](https://github.com/boson-joe/vimwintab/wiki/_new#vimwintab-user-guide)
+[Go up](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-User-Guide#vimwintab-user-guide)
