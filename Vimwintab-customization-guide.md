@@ -23,6 +23,8 @@ The behavior of the plugin can be changed to your liking. There are to ways of d
 Variables
 ---------
 
+To see these from Vim, start typing `:h g:wintab_` and then press `Tab` until you find a correct variable.
+
 Here is a list of variables and their possible values that you can place in your vimrc file to change the plugin's behavior:
 
 `g:wintab_mode`<br>
