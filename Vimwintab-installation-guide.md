@@ -10,7 +10,7 @@ Table of Contents
 -----------------
 
 * [Manual](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-installation-guide)
-* [Plugin manager]()
+* [Plugin manager](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-installation-guide)
 
 Manual
 ------
