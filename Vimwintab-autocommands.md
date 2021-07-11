@@ -32,9 +32,9 @@ This events - `TerminalOpen` ,`CmdWinEnter`, `FileType` ,`BufEnter` will trigger
 * Catching windows being resized.<br>
 Vim is giving no uniformed way of seeing when windows were resized. These events are trying to do the job:
 
-1. `CmdwinLeave`, `CmdlineLeave` are here to process commands typed by the user and see if they are ones of the following - "res[ize]", "clo[se]", "q[uit]", "hid[e]"; 
-2. `OptionSet` - to see when "window", "winheight", "winwidth" options are set; 
-3. `VimResized` - when Vim itself is resized. Huge workaround, I know. Know any other ways?
+    + `CmdwinLeave`, `CmdlineLeave` are here to process commands typed by the user and see if they are ones of the following - "res[ize]", "clo[se]", "q[uit]", "hid[e]";
+    + `OptionSet` - to see when "window", "winheight", "winwidth" options are set;
+    + `VimResized` - when Vim itself is resized. Huge workaround, I know. Know any other ways?
         
  * Adding buffers.<br>
   If `g:wintab_mode` is "fullauto", 'BufEnter', and if "halfman" - `BufNew` are triggering `HandleBufAddition()` with "<abuf> as buffer name and `win_getid()` as window id.
