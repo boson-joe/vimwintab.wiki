@@ -1,7 +1,7 @@
 Vimwintab functions
 ===================
 
-[Go to main page](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-Wiki-Home-Page)<br>
+[Go to main page](https://github.com/boson-joe/vimwintab/wiki#vimwintab-wiki)<br>
 [Go to development](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-development#vimwintab-development)
 
 This is a list of functions provided by the plugin, grouped by its functionality, with a little description for each of them.
