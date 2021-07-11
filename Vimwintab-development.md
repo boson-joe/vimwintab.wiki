@@ -1,6 +1,8 @@
 Vimwintab development
 =====================
 
+[Go to main](https://github.com/boson-joe/vimwintab/wiki#vimwintab-wiki)<br>
+
 If you are interested in contributing to the [plugin](https://github.com/boson-joe/vimwintab) development, you may find [this](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-functions#vimwintab-functions) documentation page useful - it contains descriptions of all the functions used by the plugin.
 
 [This](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-autocommands#vimwintab-autocommands) page contains descriptions of autocommands and events that trigger different actions. The guts of the plugin are in autocommands.
