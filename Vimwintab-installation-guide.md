@@ -15,6 +15,7 @@ Table of Contents
 Manual
 ------
 
-
+-----
+[Go up](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-installation-guide)
 Plugin manager
 --------------
