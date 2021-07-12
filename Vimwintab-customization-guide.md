@@ -65,7 +65,7 @@ Defines highlighting for different tabs. Should be a string containing the name 
 Default - regular: `Pmenu`, selected: `Search`, blanks: `Pmenu`.
 
 `g:wintab_resize_timer`<br>
-Defines time in milliseconds when data structures will be updated and tabs redrawn after `HandleWinResize()` is called. Cannot resize without timer as Vim updates info about some windows with delay so it is hard to catch with au.
+Defines time in milliseconds when data structures will be updated and tabs redrawn after `HandleWinResize()` is called. Cannot resize without timer as Vim updates info about some windows with delay so it is hard to catch with au.<br>
 Default - `20`.
 
 Change behaviour during execution
