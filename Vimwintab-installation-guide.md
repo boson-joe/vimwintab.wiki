@@ -9,8 +9,14 @@ This is a guide on installation of [vimwintab](https://github.com/boson-joe/vimw
 Table of Contents
 -----------------
 
+* [Requirements]()
 * [Manual](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-installation-guide#manual)
 * [Plugin manager](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-installation-guide#plugin-manager)
+
+Requirements
+-----------
+
+To make sure the plugin works properly, we suggest you to check that your Vim has version 8.2 or higher (`:echo v:version >= 802` should print out 1), has `popupwin` option set during compilation (`:echo has("popupwin")` should print out 1), and `compatible` option is off (`:echo &compatible` should print out 0).
 
 Manual
 ------
