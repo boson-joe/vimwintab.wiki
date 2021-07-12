@@ -23,7 +23,7 @@ The behavior of the plugin can be changed to your liking. There are to ways of d
 Variables
 ---------
 
-To see these from Vim, start typing `:h g:wintab_` and then press `Tab` until you find a correct variable.
+To see these from Vim, start typing `:h g:wintab_` and then press `Tab` until you find a variable needed.
 
 Here is a list of variables and their possible values that you can place in your vimrc file to change the plugin's behavior:
 
@@ -34,7 +34,7 @@ Defines a mode in which plugin operates. The following modes are supported:
 * fullman &emsp; - add a buffer to a window if user directly asks for that.<br>
 
 Should be a string containing one of the modes names.<br>
-Default - `fullauto`.
+Default - `"fullauto"`.
 
 `g:wintab_go_to_new_tab`<br>
 Defines whether need to go to a newly opened tab, or remain at the current one. 0 - no, non-0 - yes.<br>
@@ -47,7 +47,7 @@ Default - `1`.
 `g:wintab_tab_left_border`
 `g:wintab_tab_right_border`<br>
 Define how borders of every tab would look like. Need to be a string.<br>
-Default - `<<` and `>>`.
+Default - `"<<"` and `">>"`.
 
 `g:wintab_tab_space`<br>
 Defines the width of space between tabs. You can make it negative, of course, but what's the point?<br>
@@ -55,14 +55,14 @@ Default - `1`.
 
 `g:wintab_tab_blank`<br>
 Defines how blank tabs (that shows that there are other tabs to the left or right of the bar that do not fit into it) would look like.<br>
-Default - `...`.
+Default - `"..."`.
 
 `g:wintab_tab_hi_regular`
 `g:wintab_tab_hi_selected`
 `g:wintab_tab_hi_blank`<br>
 
 Defines highlighting for different tabs. Should be a string containing the name of a highlight group<br>
-Default - regular: `Pmenu`, selected: `Search`, blanks: `Pmenu`.
+Default - regular: `"Pmenu"`, selected: `"Search"`, blanks: `"Pmenu"`.
 
 `g:wintab_resize_timer`<br>
 Defines time in milliseconds when data structures will be updated and tabs redrawn after `HandleWinResize()` is called. Cannot resize without timer as Vim updates info about some windows with delay so it is hard to catch with au.<br>
