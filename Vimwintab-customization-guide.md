@@ -32,33 +32,41 @@ Defines a mode in which plugin operates. The following modes are supported:
 * fullauto &emsp; - add a buffer to a window if the buffer is entered from this window.
 * halfman &emsp;- add a buffer to a window if the new buffer is created from this window.
 * fullman &emsp; - add a buffer to a window if user directly asks for that.<br>
-Should be a string containing one of the modes names.
+
+Should be a string containing one of the modes names.<br>
+Default - `fullauto`.
 
 `g:wintab_go_to_new_tab`<br>
-Defines whether need to go to a newly opened tab, or remain at the current one. 0 - no, non-0 - yes.
+Defines whether need to go to a newly opened tab, or remain at the current one. 0 - no, non-0 - yes.<br>
+Default - `0`.
 
 `g:wintab_vim_startup`<br>
-Defines whether plugin needs to catch layout upon Vim startup. 0 - no, non-0 - yes.
+Defines whether plugin needs to catch layout upon Vim startup. 0 - no, non-0 - yes.<br>
+Default - `1`.
 
 `g:wintab_tab_left_border`
 `g:wintab_tab_right_border`<br>
-Define how borders of every tab would look like. Need to be a string.
+Define how borders of every tab would look like. Need to be a string.<br>
+Default - `<<` and `>>`.
 
 `g:wintab_tab_space`<br>
-Defines the width of space between tabs. You can make it negative, of course, but what's the point?
+Defines the width of space between tabs. You can make it negative, of course, but what's the point?<br>
+Default - `1`.
 
 `g:wintab_tab_blank`<br>
-Defines how blank tabs (that shows that there are other tabs to the left or right of the bar that do not fit into it) would look like.
+Defines how blank tabs (that shows that there are other tabs to the left or right of the bar that do not fit into it) would look like.<br>
+Default - `...`.
 
 `g:wintab_tab_hi_regular`
 `g:wintab_tab_hi_selected`
 `g:wintab_tab_hi_blank`<br>
 
-Defines highlighting for different tabs. Should be a string containing the name of a highlight group.
+Defines highlighting for different tabs. Should be a string containing the name of a highlight group<br>
+Default - regular: `Pmenu`, selected: `Search`, blanks: `Pmenu`.
 
 `g:wintab_resize_timer`<br>
 Defines time in milliseconds when data structures will be updated and tabs redrawn after `HandleWinResize()` is called. Cannot resize without timer as Vim updates info about some windows with delay so it is hard to catch with au.
-
+Default - `20`.
 
 Change behaviour during execution
 ---------------------------------
