@@ -28,6 +28,8 @@ You can install the plugin by simply putting the files of the plugin in `plugin`
 Plugin manager
 --------------
 
+You may find plugin managers convenient to install and manage plugins you want in your Vim, including **vimwintab**.
+
 [**vim-plug**](https://github.com/junegunn/vim-plug)
 
 If you are using **vim-plug** plugin manager, refer to their manual [here](https://github.com/junegunn/vim-plug#usage).
