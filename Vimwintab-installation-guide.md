@@ -30,7 +30,7 @@ Plugin manager
 
 [**vim-plug**](https://github.com/junegunn/vim-plug)
 
-If you are using **vim-plug** plugin manager, refer to their manual [here](https://github.com/junegunn/vim-plug#usage)
+If you are using **vim-plug** plugin manager, refer to their manual [here](https://github.com/junegunn/vim-plug#usage).
 
 [**Vundle**](https://github.com/VundleVim/Vundle.vim)
 
@@ -38,7 +38,7 @@ If you are using **vim-plug** plugin manager, refer to their manual [here](https
 
 [**Pathogen**](https://github.com/tpope/vim-pathogen)
 
-If you are using **Pathogen** plugin manager, refer to their manual [here](https://github.com/tpope/vim-pathogen#installation)
+If you are using **Pathogen** plugin manager, refer to their manual [here](https://github.com/tpope/vim-pathogen#installation).
 
 -----
 [Go up](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-installation-guide)
