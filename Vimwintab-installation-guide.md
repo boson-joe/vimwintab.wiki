@@ -30,15 +30,15 @@ Plugin manager
 
 [**vim-plug**](https://github.com/junegunn/vim-plug)
 
-If you are using **vim-plug** plugin manager, put the following into your vimrc:
+If you are using **vim-plug** plugin manager, refer to their manual [here](https://github.com/junegunn/vim-plug#usage)
 
-    call plug#begin(...)
-        ...
-        Plug 'boson-joe/vimwintab'
-        ...
-    call plug#end()
+[**Vundle**](https://github.com/VundleVim/Vundle.vim)
 
-Then save and re-source your vimrc, and make `:PlugInstall` command to install plugins.
+**Vundle** plugin manager seems to require `filetype off`, which is desirable, though not required, to be `on` for **vimwintab** smooth operation, so we are not describing the procedure here.
+
+[**Pathogen**](https://github.com/tpope/vim-pathogen)
+
+If you are using **Pathogen** plugin manager, refer to their manual [here](https://github.com/tpope/vim-pathogen#installation)
 
 -----
 [Go up](https://github.com/boson-joe/vimwintab/wiki/Vimwintab-installation-guide)
