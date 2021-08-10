@@ -16,7 +16,7 @@ Table of Contents
 Requirements
 -----------
 
-To make sure the plugin works properly, we suggest you to check that your Vim has version 8.2 or higher (`:echo v:version >= 802` should print out 1), has `popupwin` option set during compilation (`:echo has("popupwin")` should print out 1), and `compatible` option is off (`:echo &compatible` should print out 0).
+To make sure the plugin works properly, we suggest you to check that your Vim has version 8.2 or higher (`:echo v:version >= 802` should print out 1).
 
 Manual
 ------
